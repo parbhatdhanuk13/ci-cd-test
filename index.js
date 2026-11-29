@@ -2,12 +2,9 @@ const express = require('express');
 const app = express();
 const port = 8282;
 
-const userData = [
-  { id: 1, name: 'John Doe', email: 'john.doe@example.com' }
-]
 
 app.get('/', (req, res) => {
-  res.json(userData);
+  res.json(`<h1>Welcome to the API!</h1>`);
 });
 
 app.listen(port, () => {
