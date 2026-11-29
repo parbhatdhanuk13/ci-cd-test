@@ -6,7 +6,7 @@ const userData = [
   { id: 1, name: 'John Doe', email: 'john.doe@example.com' }
 ]
 
-app.get('/users', (req, res) => {
+app.get('/', (req, res) => {
   res.json(userData);
 });
 
