@@ -4,7 +4,7 @@ const port = 8282;
 
 
 app.get('/', (req, res) => {
-  res.json(`<h1>Welcome to the API!</h1>`);
+  res.send(`<h1>Welcome to the API!</h1>`);
 });
 
 app.listen(port, () => {
