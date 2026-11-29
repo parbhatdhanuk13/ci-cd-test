@@ -1,6 +1,6 @@
 const express = require('express');
 const app = express();
-const port = 3000;
+const port = 8282;
 
 const userData = [
   { id: 1, name: 'John Doe', email: 'john.doe@example.com' }
