@@ -68,9 +68,9 @@ const htmlContent=`
     <body>
       <div class="card">
         <div class="avatar">P</div>
-        <h2>Parbhat Dhanuk</h2>
-        <div class="designation">Senior Software Engineer</div>
-        <div class="details">Age: 35 Years</div>
+        <h2>Parbhat Dhanuk from dhangadhi</h2>
+        <div class="designation">Software Engineer</div>
+        <div class="details">Age: 30 Years</div>
       </div>
     </body>
     </html>
