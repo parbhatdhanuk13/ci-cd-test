@@ -39,6 +39,6 @@ jobs:
             npm ci --omit=dev
 
             echo "Restarting backend..."
-            pm2 restart parbhat
+            pm2 reload parbhat
 
             echo "Deployment completed!"
